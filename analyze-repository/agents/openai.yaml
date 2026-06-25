@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Repository"
+  short_description: "Deep structure analysis for code repositories"
+  default_prompt: "Use $analyze-repository to explain this codebase with a deep repository analysis."
