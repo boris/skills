@@ -25,3 +25,10 @@ Deep repository analysis workflow for newly cloned, updated, or unfamiliar
 codebases. It guides Codex through read-only inspection of architecture,
 directories, dependencies, entry points, key modules, and setup instructions,
 then returns the findings in a consistent Markdown format.
+
+### `project-roadmap`
+
+Produces a concise overview of a project with a goal, high-level deliverables
+and why they matter, tasks grouped by purpose, and any relevant dependencies,
+risks, or success criteria. It keeps enough detail for a development team to
+turn the work into tickets without becoming a detailed to-do list.
