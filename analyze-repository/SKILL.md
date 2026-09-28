@@ -71,6 +71,13 @@ Summarize how to run the project locally and validate it:
 
 Do not invent commands. If setup is missing or unclear, say what is documented and what remains uncertain.
 
+### 7. Working And Failure Modes
+
+Summarize the working and failure modes of the services:
+
+- What can we expect when the service is running properly and how can we test it (include curl request, grpc calls, any other command we can use to demonstrate the service is working)
+- What are the failure modes: How the service could fail, how can we verify it, what the logical debug process would look like
+
 ## Required Output Format
 
 When delivering the analysis, skip conversational filler and use exactly these top-level Markdown headers, in this order:
